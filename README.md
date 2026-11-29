@@ -42,6 +42,7 @@
   <i>Keep learning. Keep building. Keep growing. 🚀</i>
 </p>
 
+![](https://komarev.com/ghpvc/?username=MaleeshaSewmini&color=brightgreen)
 
 <!---
 MaleeshaSewmini/MaleeshaSewmini is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.

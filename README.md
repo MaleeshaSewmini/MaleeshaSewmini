@@ -18,11 +18,10 @@
 ### 🛠️ Languages and Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,html,css,ts,git,github,vscode,idea,aws,opencv,nextjs&perline=8" alt="Technology icons" />
+  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,html,css,ts,git,github,vscode,idea,aws,opencv,nextjs,mysql&perline=8" alt="Technology icons" />
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/SQL-Database-4479A1?style=for-the-badge&logo=databricks&logoColor=white" alt="SQL" />
   <img src="https://img.shields.io/badge/TestNG-Framework-orange?style=for-the-badge" alt="TestNG" />
   <img src="https://img.shields.io/badge/Selenium-Automation-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium" />
   <img src="https://img.shields.io/badge/Playwright-Testing-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" />
@@ -44,3 +43,8 @@
 </p>
 
 ![](https://komarev.com/ghpvc/?username=MaleeshaSewmini&color=brightgreen)
+
+<!---
+MaleeshaSewmini/MaleeshaSewmini is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+You can click the Preview link to take a look at your changes.
+--->

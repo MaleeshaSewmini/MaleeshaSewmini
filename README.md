@@ -1,4 +1,3 @@
-
 <h1 align="left">Hi, I'm Maleesha Sewmini 👋</h1>
 
 <p>
@@ -19,14 +18,16 @@
 ### 🛠️ Languages and Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,html,css,ts,git,github,vscode,TestNG,Selenium,Playwright,Next.js" alt="Technology icons" />
+  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,html,css,ts,git,github,vscode,idea,aws,opencv,nextjs&perline=8" alt="Technology icons" />
 </p>
 
 <p>
   <img src="https://img.shields.io/badge/TestNG-Framework-orange?style=for-the-badge" alt="TestNG" />
   <img src="https://img.shields.io/badge/Selenium-Automation-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium" />
   <img src="https://img.shields.io/badge/Playwright-Testing-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" />
+  <img src="https://img.shields.io/badge/MediaPipe-Google-0097A7?style=for-the-badge&logo=google&logoColor=white" alt="MediaPipe" />
 </p>
+
 ---
 
 ### 📊 GitHub Activity

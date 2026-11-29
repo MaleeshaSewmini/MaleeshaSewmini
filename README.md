@@ -1,5 +1,5 @@
 
-<h1 align="left">Hi, I'm Maleesha 👋</h1>
+<h1 align="left">Hi, I'm Maleesha Sewmini 👋</h1>
 
 <p>
   Bsc (Hons) in Computer Science | Wayamba University of Sri Lanka

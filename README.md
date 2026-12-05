@@ -37,6 +37,9 @@
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MaleeshaSewmini&layout=compact&theme=dark&hide_border=true&cache_seconds=86400)
 
 ---
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=MaleeshaSewmini&theme=tokyonight&hide_border=true" alt="GitHub Streak Stats" />
+</p>
 
 <p align="center">
   <i>Keep learning. Keep building. Keep growing. 🚀</i>

@@ -34,7 +34,13 @@
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MaleeshaSewmini&show_icons=true&theme=dark&hide_border=true&cache_seconds=86400)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MaleeshaSewmini&layout=compact&theme=dark&hide_border=true&cache_seconds=86400)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MaleeshaSewmini&layout=compact&theme=dark&hide_border=true&cache_seconds=86400)>
+</p>
+
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=MaleeshaSewmini&theme=tokyonight&hide_border=true" alt="GitHub Streak Stats" />
+</p>
 
 ---
 

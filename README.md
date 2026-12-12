@@ -10,10 +10,10 @@
 
 ### ⚡ About Me
 
-- 🎓 Computer Science undergraduate
-- 💻 Interested in software development and AI/ML
-- 🌱 Currently learning and building projects
-- 🚀 Interested in solving real-world problems
+- 🎓 Computer Science Undergraduate
+- 💻 Interested in Software Development and AI/ML
+- 🌱 Currently Learning and Building Projects
+- 🚀 Interested in Solving real-world problems
 
 ### 🛠️ Languages and Tools
 
